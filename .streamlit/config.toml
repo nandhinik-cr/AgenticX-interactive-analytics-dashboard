@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+chartCategoricalColors = [
+    "#8B5CF6",
+    "#22D3EE",
+    "#F472B6",
+    "#34D399",
+    "#FBBF24",
+]

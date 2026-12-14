@@ -1,0 +1,7 @@
+customer_id,signup_date,last_purchase_date,age,total_spend,status,region
+1001,2026-01-10,2026-12-05,34.0,1250.5,completed,northeast
+1002,2026-01-15,2026-02-01,29.0,875.25,pending,south
+1003,2026-02-20,,45.0,2100.0,completed,west
+1004,2026-03-01,2026-03-15,,500.0,completed,north
+1005,2026-03-10,2026-03-20,41.0,650.0,pending,northeast
+1007,2026-04-12,2026-04-20,52.0,1500.0,completed,west
